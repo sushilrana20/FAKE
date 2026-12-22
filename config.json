@@ -1,0 +1,16 @@
+{
+  "brand_name": "@YourBrand",
+  "niche": "daily productivity, tech, and mindset tips",
+  "mode": "both",
+  "style": "rotate",
+  "format": "vertical",
+  "photo_format": "portrait",
+  "photo_file_format": "png",
+  "fps": 30,
+  "duration_seconds": 12,
+  "preset": "veryfast",
+  "crf": 22,
+  "enable_ambient_music": true,
+  "gemini_model": "gemini-2.5-flash",
+  "cta_default": "Save for tomorrow & follow daily"
+}
